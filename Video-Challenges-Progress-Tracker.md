@@ -1,4 +1,5 @@
 # Video Challenges Progress Tracker 
+> Knowledge is Power.
 ## Completed:  
 ### Computer Basics:
 * The 4 Basic Parts of a Computer 
@@ -10,3 +11,4 @@
 * How To Measure Data Size
 * Measuring Data Speed 
 * Types of Computers
+
