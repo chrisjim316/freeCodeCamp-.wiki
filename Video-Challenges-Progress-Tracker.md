@@ -1,4 +1,4 @@
-# **Video Challenges Progress Tracker **
+# Video Challenges Progress Tracker 
 ## Completed:  
 ### Computer Basics:
 * The 4 Basic Parts of a Computer 
