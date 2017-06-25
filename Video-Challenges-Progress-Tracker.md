@@ -1,6 +1,6 @@
-### **Video Challenges Progress Tracker **
+# **Video Challenges Progress Tracker **
 ## Completed 
-# Computer Basics:
+### Computer Basics:
 * The 4 Basic Parts of a Computer Complete
 * More Computer Hardware Complete
 * Chips and Moore's Law Complete
