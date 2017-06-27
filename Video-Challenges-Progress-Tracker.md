@@ -1,7 +1,7 @@
 # Video Challenges Progress Tracker 
 > Knowledge is Power.
 
-> There are multiple choice questions after every video watched for revision and mastery of ideas. 
+> There are multiple choice questions after every video challenge for revision and mastery of ideas. 
 ## Completed:  
 ### Computer Basics:
 * The 4 Basic Parts of a Computer 
