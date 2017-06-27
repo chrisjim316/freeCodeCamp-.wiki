@@ -11,17 +11,26 @@
 * How To Measure Data Size
 * Measuring Data Speed 
 * Types of Computers
-* Computer Basics: More on the Motherboard Complete
-* Computer Basics: Data Networks Complete
-* Computer Basics: IP Addresses Complete
-* Computer Basics: How the Internet Works Complete
-* Computer Basics: Software Complete
-* Computer Basics: Content Delivery Networks Complete
-* Analog vs Digital and File Compression Complete
-* Routers and Packets Complete
-* Source Code Complete
-* Console and Logging Complete
-* Variables In Code Complete
-* What Do Programmers Do? Complete
+* Computer Basics: More on the Motherboard 
+* Computer Basics: Data Networks 
+* Computer Basics: IP Addresses 
+* Computer Basics: How the Internet Works 
+* Computer Basics: Software 
+* Computer Basics: Content Delivery Networks 
+* Analog vs Digital and File Compression
+* Routers and Packets 
+* Source Code 
+* Console and Logging 
+* Variables In Code 
+* What Do Programmers Do? 
 * Computer Security
 
+### The DOM (Document Object Model):
+* The DOM: What's the Document Object Model? 
+* The DOM: Style in the Header, Script in the Footer
+
+### JavaScript Lingo 
+* JavaScript Lingo: MDN and Documentation 
+* JavaScript Lingo: Value Types 
+* JavaScript Lingo: Variables & camelCase 
+* JavaScript Lingo: Arrays & Objects
