@@ -36,3 +36,13 @@ There are multiple choice questions after every video challenge for revision and
 * JavaScript Lingo: Value Types 
 * JavaScript Lingo: Variables & camelCase 
 * JavaScript Lingo: Arrays & Objects
+* JavaScript Lingo: Finding and Indexing Data in Arrays 
+* JavaScript Lingo: Manipulating Data 
+* JavaScript Lingo: Math 
+* JavaScript Lingo: Loops 
+* JavaScript Lingo: Regular Expressions
+
+### Chrome Developer Tools 
+* Chrome Dev Tools: Elements 
+
+[Full map](https://www.freecodecamp.org/map) of the FCC curriculum. 
