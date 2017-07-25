@@ -21,13 +21,13 @@ This repository serves to keep a record of every project I created and every les
  
 
 ## Projects
-###* **Personal Portfolio**
+### **Personal Portfolio**
 ![PP](https://github.com/chrisjim316/freeCodeCamp-/blob/master/Assets/Images/Personal-Portfolio/Intro.JPG?raw=true)
 [LIVE DEMO](https://iam-chrisjim.github.io/)  -        [SOURCE CODE](https://codepen.io/liljimbos/pen/RgxryK/)
-###* **Local Weather App**
+### **Local Weather App**
 ![thumbnail](https://github.com/chrisjim316/Local-Weather-App-/blob/master/Images/NEWthumbnail.JPG?raw=true)
 [LIVE DEMO](https://codepen.io/liljimbos/full/dzbJqR/)    -     [SOURCE CODE](https://codepen.io/liljimbos/pen/dzbJqR)
-###* **Tribute Page**
+### **Tribute Page**
 ![AlanTuringTP](https://github.com/chrisjim316/freeCodeCamp-/blob/master/Assets/Images/TributePage/Intro.JPG?raw=true)
 [LIVE DEMO](https://codepen.io/liljimbos/full/eReeMM/)    -     [SOURCE CODE](https://codepen.io/liljimbos/pen/eReeMM) 
 
