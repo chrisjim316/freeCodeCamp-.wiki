@@ -27,9 +27,13 @@ This repository serves to keep a record of every project I created and every les
 ### **Local Weather App**
 ![thumbnail](https://github.com/chrisjim316/Local-Weather-App-/blob/master/Images/NEWthumbnail.JPG?raw=true)
 [LIVE DEMO](https://codepen.io/liljimbos/full/dzbJqR/)    -     [SOURCE CODE](https://codepen.io/liljimbos/pen/dzbJqR)
+### **Random Quote Generator**
+![random quote generator](https://github.com/chrisjim316/freeCodeCamp-/blob/master/Assets/Images/Random%20Quote%20Generator/thumbnail.JPG?raw=true)
+[LIVE DEMO](https://codepen.io/liljimbos/full/JydZJX/)    -     [SOURCE CODE](https://codepen.io/liljimbos/pen/JydZJX)
 ### **Tribute Page**
 ![AlanTuringTP](https://github.com/chrisjim316/freeCodeCamp-/blob/master/Assets/Images/TributePage/Intro.JPG?raw=true)
 [LIVE DEMO](https://codepen.io/liljimbos/full/eReeMM/)    -     [SOURCE CODE](https://codepen.io/liljimbos/pen/eReeMM) 
+
 
  
 
