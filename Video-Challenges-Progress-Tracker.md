@@ -55,5 +55,7 @@ There are multiple choice questions after every video challenge for revision and
 * Chrome Dev Tools: Profiles
   - this panel lets you profile the execution time and memory usage of a web app or page
   - primarily applies to JavaScript 
+* Chrome Dev Tools: Resources
+  - this panel lets you inspect resources that are loaded in the inspected page.
 
 [Full map](https://www.freecodecamp.org/map) of the FCC curriculum. 
